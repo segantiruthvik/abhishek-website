@@ -31,7 +31,7 @@ const Footer = () => {
   ]
 
   return (
-    <footer className="hidden md:block relative bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo overflow-hidden">
+    <footer className="hidden md:block relative bg-transparent overflow-hidden">
       {/* Animated Starfield Background */}
       <div className="absolute inset-0 opacity-30">
         {stars.map((star) => (

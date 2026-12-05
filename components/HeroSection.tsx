@@ -33,11 +33,11 @@ const HeroSection = () => {
   }, [])
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-transparent">
       {/* View Plan Button - Top Right */}
       {isViewPlanVisible && (
         <motion.button
-          className="fixed top-6 right-6 z-50 bg-spiritual-gold hover:bg-yellow-400 text-deep-indigo px-4 py-2 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 font-semibold text-sm"
+          className="fixed top-6 right-6 z-50 glass-pill text-spiritual-gold hover:text-yellow-300 px-5 py-2 transition-all duration-300 font-semibold text-sm"
           initial={{ scale: 0, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 0.5 }}
@@ -306,7 +306,7 @@ const HeroSection = () => {
           className="flex flex-col sm:flex-row gap-4 justify-center items-center"
         >
           <motion.button
-            className="btn-primary glow-gold relative overflow-hidden group"
+            className="btn-primary glow-gold glass-gloss relative overflow-hidden group"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}

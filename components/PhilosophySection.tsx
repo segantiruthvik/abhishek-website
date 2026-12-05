@@ -127,7 +127,7 @@ const PhilosophySection = () => {
 
 
   return (
-    <section className="section-padding bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo relative overflow-hidden">
+    <section className="section-padding bg-transparent relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-spiritual-gold rounded-full blur-3xl" />
@@ -162,10 +162,10 @@ const PhilosophySection = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="group relative"
             >
-              <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-spiritual-gold/20 hover:border-spiritual-gold/40 transition-all duration-300 hover:shadow-xl hover:shadow-spiritual-gold/20 h-full">
+              <div className="relative glass glass-hover rounded-3xl p-8 transition-all duration-300 h-full">
                 {/* Icon Container */}
                 <motion.div
-                  className={`w-16 h-16 bg-gradient-to-r ${principle.color} rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform duration-300`}
+                  className={`w-16 h-16 bg-gradient-to-r ${principle.color} rounded-2xl flex items-center justify-center glass-tile mb-6 mx-auto group-hover:scale-110 transition-transform duration-300`}
                   whileHover={{ rotate: 5 }}
                 >
                   <principle.icon className="w-8 h-8 text-white" />
@@ -180,7 +180,7 @@ const PhilosophySection = () => {
                 </p>
 
                 {/* Hover Glow Effect */}
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-r opacity-0 group-hover:opacity-10 transition-opacity duration-300 bg-spiritual-gold" />
+                <div className="absolute inset-0 rounded-3xl bg-gradient-to-r opacity-0 group-hover:opacity-10 transition-opacity duration-300 bg-spiritual-gold" />
                 
                 {/* Corner Decoration */}
                 <div className="absolute top-4 right-4 w-2 h-2 bg-spiritual-gold/50 rounded-full group-hover:bg-spiritual-gold transition-colors duration-300" />
@@ -217,10 +217,10 @@ const PhilosophySection = () => {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   className="group relative"
                 >
-                  <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-spiritual-gold/20 hover:border-spiritual-gold/40 transition-all duration-300 hover:shadow-xl hover:shadow-spiritual-gold/20 h-full">
+                  <div className="relative glass glass-hover rounded-3xl p-8 transition-all duration-300 h-full">
                     {/* Icon Container */}
                     <motion.div
-                      className={`w-16 h-16 bg-gradient-to-r ${principle.color} rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform duration-300`}
+                      className={`w-16 h-16 bg-gradient-to-r ${principle.color} rounded-2xl flex items-center justify-center glass-tile mb-6 mx-auto group-hover:scale-110 transition-transform duration-300`}
                       whileHover={{ rotate: 5 }}
                     >
                       <principle.icon className="w-8 h-8 text-white" />
@@ -235,7 +235,7 @@ const PhilosophySection = () => {
                     </p>
 
                     {/* Hover Glow Effect */}
-                    <div className="absolute inset-0 rounded-2xl bg-gradient-to-r opacity-0 group-hover:opacity-10 transition-opacity duration-300 bg-spiritual-gold" />
+                    <div className="absolute inset-0 rounded-3xl bg-gradient-to-r opacity-0 group-hover:opacity-10 transition-opacity duration-300 bg-spiritual-gold" />
                     
                     {/* Corner Decoration */}
                     <div className="absolute top-4 right-4 w-2 h-2 bg-spiritual-gold/50 rounded-full group-hover:bg-spiritual-gold transition-colors duration-300" />
@@ -273,7 +273,7 @@ const PhilosophySection = () => {
           transition={{ duration: 0.8, delay: 0.8 }}
           className="text-center mt-4 md:mt-16"
         >
-          <div className="relative bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-spiritual-gold/20 max-w-4xl mx-auto">
+          <div className="glass rounded-3xl p-8 max-w-4xl mx-auto">
             <div className="absolute top-4 left-4 w-8 h-8 bg-spiritual-gold/20 rounded-full" />
             <div className="absolute bottom-4 right-4 w-6 h-6 bg-spiritual-gold/10 rounded-full" />
             

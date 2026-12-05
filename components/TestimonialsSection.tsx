@@ -107,7 +107,7 @@ const TestimonialsSection = () => {
   }
 
   return (
-    <section className="px-4 md:px-8 lg:px-16 pt-2 md:pt-20 pb-4 md:pb-20 bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo relative overflow-hidden">
+    <section className="px-4 md:px-8 lg:px-16 pt-2 md:pt-20 pb-4 md:pb-20 bg-transparent relative overflow-hidden">
       <div className="container-custom relative z-10">
         <motion.div
           ref={ref}
@@ -131,14 +131,14 @@ const TestimonialsSection = () => {
                 initial={{ opacity: 0, y: 30 }}
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.8 + index * 0.2 }}
-                className="bg-white/90 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 relative"
+                className="glass glass-hover rounded-3xl p-6 transition-all duration-300"
               >
                 <div className="flex items-center mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
                     <Star key={i} className="w-4 h-4 text-spiritual-gold fill-current" />
                   ))}
                 </div>
-                <p className="text-dark-gray font-semibold italic mb-4 leading-relaxed">
+                <p className="text-cream/90 font-semibold italic mb-4 leading-relaxed">
                   "{testimonial.text}"
                 </p>
                 <div className="flex items-center">
@@ -148,8 +148,8 @@ const TestimonialsSection = () => {
                     </span>
                   </div>
                   <div>
-                    <p className="font-black text-dark-gray text-sm">{testimonial.name}</p>
-                    <p className="text-dark-gray font-semibold text-xs">Verified Client</p>
+                    <p className="font-black text-white text-sm">{testimonial.name}</p>
+                    <p className="text-cream/70 font-semibold text-xs">Verified Client</p>
                   </div>
                 </div>
                 
@@ -183,14 +183,14 @@ const TestimonialsSection = () => {
                     initial={{ opacity: 0, y: 30 }}
                     animate={inView ? { opacity: 1, y: 0 } : {}}
                     transition={{ duration: 0.6, delay: 0.8 + index * 0.2 }}
-                    className="bg-white/90 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 relative"
+                    className="glass glass-hover rounded-3xl p-6 transition-all duration-300"
                   >
                     <div className="flex items-center mb-4">
                       {[...Array(testimonial.rating)].map((_, i) => (
                         <Star key={i} className="w-4 h-4 text-spiritual-gold fill-current" />
                       ))}
                     </div>
-                    <p className="text-dark-gray font-semibold italic mb-4 leading-relaxed">
+                    <p className="text-cream/90 font-semibold italic mb-4 leading-relaxed">
                       "{testimonial.text}"
                     </p>
                     <div className="flex items-center">
@@ -200,8 +200,8 @@ const TestimonialsSection = () => {
                         </span>
                       </div>
                       <div>
-                        <p className="font-black text-dark-gray text-sm">{testimonial.name}</p>
-                        <p className="text-dark-gray font-semibold text-xs">Verified Client</p>
+                        <p className="font-black text-white text-sm">{testimonial.name}</p>
+                        <p className="text-cream/70 font-semibold text-xs">Verified Client</p>
                       </div>
                     </div>
                     

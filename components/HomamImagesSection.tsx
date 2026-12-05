@@ -78,7 +78,7 @@ const HomamImagesSection = () => {
       transition={{ duration: 0.8, delay: 0.4 }}
       className="relative"
     >
-      <div className="relative bg-gradient-to-br from-spiritual-gold/10 to-midnight-blue/10 rounded-2xl p-8 backdrop-blur-sm border border-spiritual-gold/30">
+      <div className="glass rounded-3xl p-8">
         {/* Image Container */}
         <div className="w-full h-80 bg-gradient-to-br from-spiritual-gold/10 to-midnight-blue/10 rounded-xl flex items-center justify-center relative overflow-hidden">
           {loading ? (

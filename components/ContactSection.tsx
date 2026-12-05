@@ -30,7 +30,7 @@ const ContactSection = () => {
   ]
 
   return (
-    <section id="contact" className="px-4 md:px-8 lg:px-16 pt-4 md:pt-20 pb-0 md:pb-0 bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo relative overflow-hidden">
+    <section id="contact" className="px-4 md:px-8 lg:px-16 pt-4 md:pt-20 pb-0 md:pb-0 bg-transparent relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-20 left-20 w-40 h-40 bg-spiritual-gold rounded-full blur-3xl" />
@@ -73,22 +73,22 @@ const ContactSection = () => {
                 transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
                 className="block group"
               >
-                <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 border border-spiritual-gold/20 hover:border-spiritual-gold/40 transition-all duration-300 hover:shadow-xl hover:shadow-spiritual-gold/20">
+                <div className="glass glass-hover rounded-3xl p-6 transition-all duration-300">
                   <div className="flex items-center space-x-4">
                     <motion.div
-                      className={`w-14 h-14 bg-gradient-to-r ${method.color} rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}
+                      className={`w-14 h-14 bg-gradient-to-r ${method.color} rounded-xl flex items-center justify-center glass-tile group-hover:scale-110 transition-transform duration-300`}
                       whileHover={{ rotate: 5 }}
                     >
                       <method.icon className="w-7 h-7 text-white" />
                     </motion.div>
                     <div className="flex-1">
-                      <h4 className="font-black text-dark-gray text-lg mb-1">
+                      <h4 className="font-black text-white text-lg mb-1">
                         {method.title}
                       </h4>
-                      <p className="text-dark-gray font-semibold text-sm mb-2">
+                      <p className="text-cream/85 font-semibold text-sm mb-2">
                         {method.description}
                       </p>
-                      <span className="inline-block px-3 py-1 bg-deep-indigo text-white text-xs rounded-full font-black border border-spiritual-gold/30">
+                      <span className="inline-block px-3 py-1 glass-pill text-white text-xs font-black">
                         {method.action}
                       </span>
                     </div>
@@ -102,17 +102,17 @@ const ContactSection = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.8 }}
-              className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 border border-spiritual-gold/20 mb-0 md:mb-0"
+              className="glass rounded-3xl p-6 mb-0 md:mb-0"
             >
               <div className="flex items-center space-x-3 mb-4">
                 <Clock className="w-5 h-5 text-spiritual-gold" />
-                <h4 className="font-black text-dark-gray">Availability</h4>
+                <h4 className="font-black text-white">Availability</h4>
               </div>
-              <div className="space-y-2 text-sm text-dark-gray font-semibold">
-                <p>Monday - Friday: <span className="text-deep-indigo font-black">9:00 AM - 8:00 PM</span></p>
-                <p>Saturday: <span className="text-deep-indigo font-black">10:00 AM - 6:00 PM</span></p>
-                <p>Sunday: <span className="text-deep-indigo font-black">11:00 AM - 5:00 PM</span></p>
-                <p className="text-deep-indigo font-black">Emergency consultations available</p>
+              <div className="space-y-2 text-sm text-cream/85 font-semibold">
+                <p>Monday - Friday: <span className="text-spiritual-gold font-black">9:00 AM - 8:00 PM</span></p>
+                <p>Saturday: <span className="text-spiritual-gold font-black">10:00 AM - 6:00 PM</span></p>
+                <p>Sunday: <span className="text-spiritual-gold font-black">11:00 AM - 5:00 PM</span></p>
+                <p className="text-spiritual-gold font-black">Emergency consultations available</p>
               </div>
             </motion.div>
           </motion.div>
