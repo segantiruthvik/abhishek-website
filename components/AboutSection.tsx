@@ -13,7 +13,7 @@ const AboutSection = () => {
 
 
   return (
-    <section id="about" className="section-padding bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo relative overflow-hidden">
+    <section id="about" className="section-padding bg-transparent relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-20 left-10 w-32 h-32 bg-spiritual-gold rounded-full blur-3xl" />
@@ -39,7 +39,7 @@ const AboutSection = () => {
 
             <div className="space-y-6 text-cream text-lg leading-relaxed">
               {/* Diverse Client Portfolio */}
-              <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-spiritual-gold/20">
+              <div className="glass rounded-3xl p-6">
                 <h3 className="font-black text-spiritual-gold text-xl mb-4 flex items-center">
                   🌟 Distinguished Client Portfolio
                 </h3>
@@ -47,51 +47,51 @@ const AboutSection = () => {
                   My clients span across <span className="text-spiritual-gold font-black">diverse professional fields</span>, including:
                 </p>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm">
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🏏</span>
                     <span className="font-black text-cream">International Women's Cricket Players</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🏛️</span>
                     <span className="font-black text-cream">Civil Servants</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">👔</span>
                     <span className="font-black text-cream">Government Officers</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🎭</span>
                     <span className="font-black text-cream">Actors & Writers</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🎬</span>
                     <span className="font-black text-cream">Directors & Producers</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🎵</span>
                     <span className="font-black text-cream">Singers</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🎨</span>
                     <span className="font-black text-cream">VFX Artists</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">📹</span>
                     <span className="font-black text-cream">DoP's</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">🏛️</span>
                     <span className="font-black text-cream">Political Leaders</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">💃</span>
                     <span className="font-black text-cream">Dancers</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">⚙️</span>
                     <span className="font-black text-cream">Engineers</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-deep-indigo/20 backdrop-blur-sm rounded-lg p-3 border border-spiritual-gold/30">
+                  <div className="flex items-center space-x-2 glass-pill rounded-xl p-3">
                     <span className="text-spiritual-gold text-lg">💻</span>
                     <span className="font-black text-cream">Software Professionals</span>
                   </div>

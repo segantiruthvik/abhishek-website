@@ -125,7 +125,7 @@ const RemediesSection = () => {
   }
 
   return (
-    <section className="py-4 px-4 md:py-20 md:px-8 lg:px-16 pb-0 md:pb-20 bg-gradient-to-b from-deep-indigo via-orange-900/20 to-deep-indigo relative overflow-hidden" style={{ paddingBottom: '0' }}>
+    <section className="py-4 px-4 md:py-20 md:px-8 lg:px-16 pb-0 md:pb-20 bg-gradient-to-b from-transparent via-orange-900/20 to-transparent relative overflow-hidden" style={{ paddingBottom: '0' }}>
       {/* Firelight Background Effect */}
       <div className="absolute inset-0 opacity-20">
         <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-orange-500/30 rounded-full blur-3xl animate-pulse" />
@@ -185,13 +185,13 @@ const RemediesSection = () => {
               className="group relative"
             >
               <motion.div
-                className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-spiritual-gold/20 hover:border-spiritual-gold/40 transition-all duration-300 cursor-pointer h-full"
+                className="glass glass-hover rounded-3xl p-6 transition-all duration-300 cursor-pointer h-full"
                 whileHover={{ scale: 1.02 }}
                 onClick={() => setExpandedCard(expandedCard === index ? null : index)}
               >
                 {/* Icon Container */}
                 <motion.div
-                  className={`w-14 h-14 bg-gradient-to-r ${remedy.color} rounded-xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300`}
+                  className={`w-14 h-14 bg-gradient-to-r ${remedy.color} rounded-xl flex items-center justify-center glass-tile mb-4 mx-auto group-hover:scale-110 transition-transform duration-300`}
                   whileHover={{ rotate: 5 }}
                 >
                   <remedy.icon className="w-7 h-7 text-white" />
@@ -220,7 +220,7 @@ const RemediesSection = () => {
                 </motion.div>
 
                 {/* Hover Glow Effect */}
-                <div className={`absolute inset-0 rounded-2xl bg-gradient-to-r ${remedy.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
+                <div className={`absolute inset-0 rounded-3xl bg-gradient-to-r ${remedy.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
                 
                 {/* Corner Decorations */}
                 <div className="absolute top-3 right-3 w-2 h-2 bg-spiritual-gold/50 rounded-full group-hover:bg-spiritual-gold transition-colors duration-300" />
@@ -268,13 +268,13 @@ const RemediesSection = () => {
                   className="group relative"
                 >
                   <motion.div
-                    className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-spiritual-gold/20 hover:border-spiritual-gold/40 transition-all duration-300 cursor-pointer h-full"
+                    className="glass glass-hover rounded-3xl p-6 transition-all duration-300 cursor-pointer h-full"
                     whileHover={{ scale: 1.02 }}
                     onClick={() => setExpandedCard(expandedCard === index ? null : index)}
                   >
                     {/* Icon Container */}
                     <motion.div
-                      className={`w-14 h-14 bg-gradient-to-r ${remedy.color} rounded-xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300`}
+                      className={`w-14 h-14 bg-gradient-to-r ${remedy.color} rounded-xl flex items-center justify-center glass-tile mb-4 mx-auto group-hover:scale-110 transition-transform duration-300`}
                       whileHover={{ rotate: 5 }}
                     >
                       <remedy.icon className="w-7 h-7 text-white" />
@@ -303,7 +303,7 @@ const RemediesSection = () => {
                     </motion.div>
 
                     {/* Hover Glow Effect */}
-                    <div className={`absolute inset-0 rounded-2xl bg-gradient-to-r ${remedy.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
+                    <div className={`absolute inset-0 rounded-3xl bg-gradient-to-r ${remedy.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
                     
                     {/* Corner Decorations */}
                     <div className="absolute top-3 right-3 w-2 h-2 bg-spiritual-gold/50 rounded-full group-hover:bg-spiritual-gold transition-colors duration-300" />

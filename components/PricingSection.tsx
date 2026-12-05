@@ -32,7 +32,7 @@ const PricingSection = () => {
   return (
     <section
       id="pricing"
-      className="section-padding bg-gradient-to-b from-deep-indigo via-midnight-blue to-deep-indigo relative overflow-hidden"
+      className="section-padding bg-transparent relative overflow-hidden"
     >
       {/* Background Elements */}
       <div className="absolute inset-0 opacity-10">
@@ -94,10 +94,10 @@ Thank you for your time.`
                 transition={{ duration: 0.6, delay: plan.delay }}
                 className="group relative w-full max-w-md"
               >
-                <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 md:p-8 border border-spiritual-gold/20 hover:border-spiritual-gold/40 transition-all duration-300 h-full flex flex-col">
+                <div className="relative glass glass-hover rounded-3xl p-6 md:p-8 transition-all duration-300 h-full flex flex-col">
                   {/* Icon Container */}
                   <motion.div
-                    className={`w-14 h-14 md:w-16 md:h-16 bg-gradient-to-r ${plan.color} rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform duration-300`}
+                    className={`w-14 h-14 md:w-16 md:h-16 bg-gradient-to-r ${plan.color} rounded-2xl flex items-center justify-center glass-tile mb-6 mx-auto group-hover:scale-110 transition-transform duration-300`}
                     whileHover={{ rotate: 5 }}
                   >
                     <Icon className="w-7 h-7 md:w-8 md:h-8 text-white" />
@@ -151,7 +151,7 @@ Thank you for your time.`
                     href={whatsappLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full bg-gradient-to-r from-spiritual-gold to-yellow-400 text-deep-indigo font-black py-2.5 px-4 rounded-full hover:shadow-lg hover:scale-105 transition-all duration-300 glow-gold text-center text-sm whitespace-nowrap relative z-10 drop-shadow-lg"
+                    className="w-full bg-gradient-to-r from-spiritual-gold to-yellow-400 text-deep-indigo font-black py-2.5 px-4 rounded-full hover:shadow-lg hover:scale-105 transition-all duration-300 glow-gold glass-gloss text-center text-sm whitespace-nowrap relative z-10 drop-shadow-lg"
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                   >
@@ -160,7 +160,7 @@ Thank you for your time.`
 
                   {/* Hover Glow Effect */}
                   <div
-                    className={`absolute inset-0 rounded-2xl bg-gradient-to-r ${plan.color} opacity-0 group-hover:opacity-5 transition-opacity duration-300 pointer-events-none`}
+                    className={`absolute inset-0 rounded-3xl bg-gradient-to-r ${plan.color} opacity-0 group-hover:opacity-5 transition-opacity duration-300 pointer-events-none`}
                   />
 
                   {/* Corner Decorations */}

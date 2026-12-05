@@ -37,7 +37,7 @@ Please let me know the best way to connect with you for guidance.
 Thank you for your time.`)}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center space-x-2"
+        className="fixed bottom-6 right-6 z-50 glass-gloss bg-green-500/90 hover:bg-green-500 text-white px-4 py-3 rounded-full border border-white/30 transition-all duration-300 flex items-center space-x-2"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.5 }}
